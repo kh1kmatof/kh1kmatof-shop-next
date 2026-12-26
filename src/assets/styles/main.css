@@ -6,21 +6,35 @@
   padding: 0;
   box-sizing: border-box;
   font-family: 'Roboto', sans-serif;
+}
+
+html {
   scroll-behavior: smooth;
 }
 
 html,
 body {
   background: var(--main-background);
+  color: var(--main-black);
   overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 .container {
   max-width: 1290px;
   width: 100%;
   margin: 0 auto;
-  padding: 0 15px;
+  padding: 0 16px;
 }
 
 a {
@@ -31,6 +45,13 @@ a {
 button {
   background: none;
   border: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+input,
+textarea,
+select {
   font-family: inherit;
 }
 

@@ -56,7 +56,9 @@
     "allCategoriesBtn": "Перейти ко всем категориям",
     "cheapestTitle": "Гарантия низких цен",
     "prevSlide": "Предыдущий слайд",
-    "nextSlide": "Следующий слайд"
+    "nextSlide": "Следующий слайд",
+    "bannerBtn": "Смотреть",
+    "allCategoriesLink": "Все"
   },
   "productCard": {
     "perMonth": "/ в мес",
@@ -76,7 +78,12 @@
     "emptyRange": "Товары в этом диапазоне не найдены",
     "filter": "Фильтр",
     "resetFilter": "Сбросить",
-    "close": "Закрыть"
+    "close": "Закрыть",
+    "sortLabel": "Сортировка",
+    "sortDefault": "Популярные",
+    "sortPriceAsc": "Сначала дешёвые",
+    "sortPriceDesc": "Сначала дорогие",
+    "sortRating": "Высокий рейтинг"
   },
   "product": {
     "allCategories": "Все категории",
@@ -206,7 +213,7 @@
       "Чиланзар / Главный проспект — 10:00–20:00 (Бесплатно)",
       "Курьерская доставка до двери — за 1 день"
     ],
-    "aboutText": "kh1kmatof market — современный интернет-магазин, созданный на базе Vue 3, Pinia и Vite.",
+    "aboutText": "kh1kmatof next — современный интернет-магазин, созданный на базе Next.js, React, TypeScript и Zustand.",
     "partnerText": "По вопросам сотрудничества и проектов пишите в Telegram (@kh1kmatof) или на GitHub.",
     "dangerZone": "Управление данными",
     "clearLocalData": "Очистить локальные данные",
@@ -237,14 +244,14 @@
     "basket": "Корзина",
     "contactUs": "Связаться с нами",
     "forSellers": "Предпринимателям",
-    "sellOnMarket": "Продавайте на kh1kmatof market",
+    "sellOnMarket": "Продавайте на kh1kmatof next",
     "sellerCabinet": "Вход для продавцов",
     "openPickup": "Открыть пункт выдачи",
     "downloadApp": "Скачать приложение",
     "socialsTitle": "kh1kmatof в соцсетях",
     "privacyPolicy": "Политика конфиденциальности",
     "userAgreement": "Пользовательское соглашение",
-    "copyright": "© {year} kh1kmatof market. Все права защищены."
+    "copyright": "© {year} kh1kmatof next. Все права защищены."
   },
   "errors": {
     "loadProducts": "Ошибка при загрузке товаров",

@@ -2,10 +2,13 @@ import type { Metadata } from 'next'
 import '@/assets/styles/variables/color.css'
 import '@/assets/styles/font.css'
 import '@/assets/styles/main.css'
+import Navbar from '@/components/Navbar'
+import Footer from '@/components/Footer'
+import BottomNav from '@/components/BottomNav'
 
 export const metadata: Metadata = {
-  title: 'kh1kmatof-shop',
-  description: 'Internet-do‘kon',
+  title: 'kh1kmatof next',
+  description: 'Next.js internet-do‘kon',
 }
 
 export default function RootLayout({
@@ -15,7 +18,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="uz">
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <BottomNav />
+      </body>
     </html>
   )
 }

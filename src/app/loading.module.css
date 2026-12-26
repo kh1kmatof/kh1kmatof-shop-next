@@ -1,0 +1,89 @@
+.wrap {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.banner {
+  height: 240px;
+  border-radius: 18px;
+  background: linear-gradient(90deg, #e7eaf0 25%, #f2f4f8 50%, #e7eaf0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite linear;
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: var(--main-surface);
+  border: 1px solid var(--main-border);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.img {
+  height: 185px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #e7eaf0 25%, #f2f4f8 50%, #e7eaf0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite linear;
+}
+
+.line,
+.line_short,
+.btn {
+  border-radius: 6px;
+  background: linear-gradient(90deg, #e7eaf0 25%, #f2f4f8 50%, #e7eaf0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite linear;
+}
+
+.line {
+  height: 16px;
+  width: 90%;
+}
+
+.line_short {
+  height: 14px;
+  width: 55%;
+}
+
+.btn {
+  height: 34px;
+  margin-top: 6px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 1180px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
