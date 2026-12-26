@@ -39,8 +39,8 @@ export default function Footer() {
 
         <div className={styles.col}>
           <h4>{mounted ? t('footer.contactUs') : 'Biz bilan bog‘lanish'}</h4>
-          <a href="tel:+998901234567">+998 90 123 45 67</a>
-          <a href="mailto:kh1kmatof@example.com">kh1kmatof@example.com</a>
+          <a href="tel:+998777120719">+998 77 712 07 19</a>
+          <a href="mailto:kh1kmatof.official@gmail.com">kh1kmatof.official@gmail.com</a>
           <Link href="/profile">{mounted ? t('nav.profile') : 'Kabinet'}</Link>
         </div>
       </div>
@@ -57,6 +57,20 @@ export default function Footer() {
             <span>{mounted ? t('footer.userAgreement') : 'Foydalanuvchi kelishuvi'}</span>
           </div>
         </div>
+      </div>
+
+      <div className={styles.kh1kmatof_sign}>
+        <p>
+          by{' '}
+          <a
+            href="https://github.com/kh1kmatof"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.kh1kmatof_brand}
+          >
+            kh1kmatof
+          </a>
+        </p>
       </div>
     </footer>
   )

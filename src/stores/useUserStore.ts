@@ -24,8 +24,8 @@ export const useUserStore = create<UserStore>()(
     (set) => ({
       name: 'Nodir Khikmatov',
       username: 'kh1kmatof',
-      phone: '+998 90 123 45 67',
-      email: 'kh1kmatof@example.com',
+      phone: '+998 77 712 07 19',
+      email: 'kh1kmatof.official@gmail.com',
       region: 'toshkent',
       setRegion: (region) => set({ region }),
       updateProfile: (data) => set(data),
